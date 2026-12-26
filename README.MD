@@ -3,7 +3,9 @@
 CreditWise is a Machine Learning-based web application that predicts whether a loan application is likely to be approved or rejected based on applicant information.
 
 It uses Logistic Regression and a Scikit-learn preprocessing pipeline, with an interactive dashboard developed using Streamlit.
+## 🚀 Live Demo
 
+Try CreditWise here: [Open CreditWise App](https://creditwisegit-eqe3sxkkx2ta46hbtjpv6r.streamlit.app/)
 ## Key Features
 
 - Loan approval prediction
