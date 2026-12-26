@@ -1,0 +1,3 @@
+Gender,Total_Applicants,Predicted_Approval_Rate,Approved_Recall
+Female,25,0.72,1.0
+Male,96,0.8438,0.9857

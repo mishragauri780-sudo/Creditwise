@@ -1,0 +1,42 @@
+CREDITWISE DATASET AUDIT
+========================================
+
+Dataset shape: (20, 6)
+
+Missing values:
+Income           0
+Credit_Score     0
+Loan_Amount      0
+Employment       0
+Education        0
+Loan_Approved    0
+
+Duplicate records:
+0
+
+Statistical summary:
+             Income  Credit_Score    Loan_Amount
+count     20.000000     20.000000      20.000000
+mean   47250.000000    664.000000  212000.000000
+std    20935.678436    114.817934   77703.891388
+min    20000.000000    500.000000  100000.000000
+25%    29500.000000    565.000000  167500.000000
+50%    42500.000000    670.000000  200000.000000
+75%    61250.000000    765.000000  250000.000000
+max    90000.000000    820.000000  400000.000000
+
+Categorical information:
+
+Employment:
+Employment
+Salaried         10
+Self-employed     5
+Unemployed        5
+Education:
+Education
+Graduate        14
+Not Graduate     6
+Loan_Approved:
+Loan_Approved
+Yes    10
+No     10

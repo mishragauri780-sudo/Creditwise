@@ -1,0 +1,124 @@
+Gender,Married,Dependents,Education,Self_Employed,ApplicantIncome,CoapplicantIncome,LoanAmount,Loan_Amount_Term,Credit_History,Property_Area,Actual_Status,Predicted_Status,Approval_Probability,Prediction_Correct
+Male,No,0,Graduate,No,6277,0.0,118.0,360.0,0.0,Rural,Rejected,Rejected,0.026043762039802996,True
+Female,Yes,0,Graduate,No,4180,2306.0,182.0,360.0,1.0,Semiurban,Approved,Approved,0.7928301218373464,True
+Male,Yes,0,Graduate,Yes,9963,0.0,180.0,360.0,1.0,Rural,Approved,Approved,0.5945391345180334,True
+Male,Yes,1,Graduate,No,5500,1260.0,170.0,360.0,1.0,Rural,Approved,Approved,0.529108519099075,True
+Female,Yes,0,Graduate,No,2330,4486.0,100.0,360.0,1.0,Semiurban,Approved,Approved,0.7867480615597237,True
+Male,No,0,Graduate,No,12000,0.0,164.0,360.0,1.0,Semiurban,Rejected,Approved,0.6754701941702002,False
+Male,Yes,3+,Graduate,Yes,10139,0.0,260.0,360.0,1.0,Semiurban,Approved,Approved,0.7700468101007656,True
+Male,Yes,1,Graduate,Yes,3450,2079.0,162.0,360.0,1.0,Semiurban,Approved,Approved,0.6634406319150583,True
+Male,No,0,Graduate,No,8566,0.0,210.0,360.0,1.0,Urban,Approved,Approved,0.518893390367815,True
+Male,No,0,Not Graduate,No,2346,1600.0,132.0,360.0,1.0,Semiurban,Approved,Approved,0.5638446149147321,True
+Male,Yes,0,Graduate,,3333,2500.0,128.0,360.0,1.0,Semiurban,Approved,Approved,0.7699126304360522,True
+Male,Yes,,Graduate,Yes,5503,4490.0,70.0,,1.0,Semiurban,Approved,Approved,0.7332426002613808,True
+Male,Yes,1,Graduate,No,6325,0.0,175.0,360.0,1.0,Semiurban,Approved,Approved,0.7186445559016821,True
+Male,Yes,0,Graduate,No,2500,3796.0,120.0,360.0,1.0,Urban,Approved,Approved,0.6330114338832853,True
+Male,Yes,0,Graduate,No,3166,2064.0,104.0,360.0,0.0,Urban,Rejected,Rejected,0.0487569233608426,True
+Male,Yes,,Not Graduate,No,3074,1800.0,123.0,360.0,0.0,Semiurban,Rejected,Rejected,0.05900351038372204,True
+Female,No,0,Graduate,No,645,3683.0,113.0,480.0,1.0,Rural,Approved,Rejected,0.49159556464079984,False
+Female,No,0,Graduate,No,1500,1800.0,103.0,360.0,0.0,Semiurban,Rejected,Rejected,0.058537461627513825,True
+Female,Yes,0,Not Graduate,No,2149,3237.0,178.0,360.0,0.0,Semiurban,Rejected,Rejected,0.0616795339157249,True
+Male,Yes,0,Graduate,Yes,2479,3013.0,188.0,360.0,1.0,Urban,Approved,Approved,0.5891568893103973,True
+Female,Yes,1,Graduate,Yes,11500,0.0,286.0,360.0,0.0,Urban,Rejected,Rejected,0.03359525190662992,True
+Male,No,0,Not Graduate,No,3975,2531.0,55.0,360.0,1.0,Rural,Approved,Rejected,0.38391000585289514,False
+Male,No,0,Graduate,No,1836,33837.0,90.0,360.0,1.0,Urban,Rejected,Rejected,0.18180978605635303,True
+Male,Yes,0,Graduate,No,2499,2458.0,160.0,360.0,1.0,Semiurban,Approved,Approved,0.7644600942164854,True
+Male,Yes,0,Graduate,No,2400,2167.0,115.0,360.0,1.0,Semiurban,Approved,Approved,0.7744330600392447,True
+Male,Yes,0,Not Graduate,No,3814,1483.0,124.0,300.0,1.0,Semiurban,Approved,Approved,0.704875727628921,True
+Female,No,,Graduate,No,3813,0.0,116.0,180.0,1.0,Urban,Approved,Approved,0.5827446120349163,True
+Male,Yes,0,Graduate,Yes,39147,4750.0,120.0,360.0,1.0,Semiurban,Approved,Approved,0.742135439611571,True
+Male,No,,Graduate,No,2987,0.0,88.0,360.0,0.0,Semiurban,Rejected,Rejected,0.05505683856164004,True
+Male,Yes,2,Graduate,No,3510,4416.0,243.0,360.0,1.0,Rural,Approved,Approved,0.653853529990571,True
+Male,Yes,0,Graduate,No,11146,0.0,136.0,360.0,1.0,Urban,Approved,Approved,0.6780408310617594,True
+Male,Yes,2,Graduate,No,6250,1695.0,210.0,360.0,1.0,Semiurban,Approved,Approved,0.8279224961884097,True
+Male,Yes,3+,Graduate,Yes,5677,1424.0,100.0,360.0,1.0,Rural,Approved,Approved,0.6255344586978138,True
+Male,Yes,0,Graduate,No,2058,2134.0,88.0,360.0,,Urban,Approved,Approved,0.6583234333473752,True
+Male,No,0,Not Graduate,No,2717,0.0,60.0,180.0,1.0,Urban,Approved,Rejected,0.45352663526520387,False
+Female,No,0,Graduate,Yes,15759,0.0,55.0,360.0,1.0,Semiurban,Approved,Approved,0.7026632743841893,True
+Male,No,0,Graduate,No,4917,0.0,130.0,360.0,0.0,Rural,Approved,Rejected,0.025653107142647298,False
+Female,Yes,1,Graduate,No,4608,2845.0,140.0,180.0,1.0,Semiurban,Approved,Approved,0.7330082852171097,True
+Female,No,0,Graduate,,3418,0.0,135.0,360.0,1.0,Rural,Rejected,Approved,0.5361400458980157,False
+Male,Yes,0,Graduate,No,2500,2118.0,104.0,360.0,1.0,Semiurban,Approved,Approved,0.7767029547601992,True
+Male,Yes,2,Graduate,No,2947,1603.0,,360.0,1.0,Urban,Rejected,Approved,0.7385492862601201,False
+Male,Yes,0,Not Graduate,No,2600,1700.0,107.0,360.0,1.0,Rural,Approved,Approved,0.5266614572081058,True
+Male,Yes,0,Graduate,No,150,1800.0,135.0,360.0,1.0,Rural,Rejected,Approved,0.6141480478672791,False
+Male,Yes,1,Graduate,No,8080,2250.0,180.0,360.0,1.0,Urban,Approved,Approved,0.5557473768636433,True
+Male,Yes,2,Not Graduate,No,3987,1411.0,157.0,360.0,1.0,Rural,Approved,Approved,0.6152890909032684,True
+Male,Yes,1,Graduate,No,3333,3250.0,158.0,360.0,1.0,Urban,Approved,Approved,0.544938984435642,True
+Male,Yes,0,Graduate,No,6250,0.0,128.0,360.0,1.0,Semiurban,Approved,Approved,0.7925624710046247,True
+Male,Yes,1,Graduate,No,18333,0.0,500.0,360.0,1.0,Urban,Rejected,Approved,0.5168429171643371,False
+Male,Yes,2,Not Graduate,No,2192,1742.0,45.0,360.0,1.0,Semiurban,Approved,Approved,0.7881167436902642,True
+Male,No,0,Not Graduate,Yes,2583,2167.0,104.0,360.0,1.0,Rural,Approved,Rejected,0.33964952581621405,False
+Male,Yes,2,Graduate,No,3800,3600.0,216.0,360.0,0.0,Urban,Rejected,Rejected,0.059599676913307253,True
+Male,Yes,2,Graduate,No,4009,1717.0,116.0,360.0,1.0,Semiurban,Approved,Approved,0.839016421749824,True
+Male,Yes,,Not Graduate,No,3523,3230.0,152.0,360.0,0.0,Rural,Rejected,Rejected,0.025912461824445426,True
+Male,Yes,2,Not Graduate,No,3333,2000.0,99.0,360.0,,Semiurban,Approved,Approved,0.7779664533744718,True
+Male,No,0,Not Graduate,No,3598,1287.0,100.0,360.0,1.0,Rural,Rejected,Rejected,0.3881968392881962,True
+Male,Yes,2,Not Graduate,No,2281,0.0,113.0,360.0,1.0,Rural,Rejected,Approved,0.6399513441699944,False
+Female,No,0,Graduate,No,2138,0.0,99.0,360.0,0.0,Semiurban,Rejected,Rejected,0.06397661869540841,True
+Male,Yes,1,Graduate,No,1538,1425.0,30.0,360.0,1.0,Urban,Approved,Approved,0.5949985762569227,True
+Male,Yes,2,Graduate,No,3159,461.0,108.0,84.0,1.0,Urban,Approved,Approved,0.7565190571873316,True
+Male,No,0,Not Graduate,No,2699,2785.0,96.0,360.0,,Semiurban,Approved,Approved,0.5580122574651176,True
+Female,No,3+,Not Graduate,No,1830,0.0,,360.0,0.0,Urban,Rejected,Rejected,0.027317403680792378,True
+Male,No,0,Not Graduate,No,4885,0.0,48.0,360.0,1.0,Rural,Approved,Rejected,0.4161558408820657,False
+Male,No,3+,Graduate,No,12500,3000.0,320.0,360.0,1.0,Rural,Rejected,Rejected,0.4547227104013014,True
+Male,No,2,Graduate,No,3617,0.0,107.0,360.0,1.0,Semiurban,Approved,Approved,0.7597282420692414,True
+,Yes,0,Graduate,No,2473,1843.0,159.0,360.0,1.0,Rural,Rejected,Approved,0.610036511312339,False
+,Yes,0,Graduate,Yes,674,5296.0,168.0,360.0,1.0,Rural,Approved,Approved,0.5258001159315118,True
+Male,Yes,2,Graduate,No,5780,0.0,192.0,360.0,1.0,Urban,Approved,Approved,0.7439375040321763,True
+Male,Yes,3+,Graduate,,4416,1250.0,110.0,360.0,1.0,Urban,Approved,Approved,0.6953915860020402,True
+Male,No,0,Not Graduate,No,3620,0.0,25.0,120.0,1.0,Semiurban,Approved,Approved,0.6122933620094447,True
+Female,Yes,1,Graduate,No,12000,0.0,496.0,360.0,1.0,Semiurban,Approved,Approved,0.6958057176964949,True
+Male,Yes,2,Graduate,No,3153,1560.0,134.0,360.0,1.0,Urban,Approved,Approved,0.7379983058649864,True
+Male,Yes,2,Graduate,Yes,2726,0.0,106.0,360.0,0.0,Semiurban,Rejected,Rejected,0.1153522156843257,True
+Male,Yes,3+,Graduate,No,4691,0.0,100.0,360.0,1.0,Semiurban,Approved,Approved,0.8177161308766391,True
+Female,No,0,Graduate,No,2900,0.0,71.0,360.0,1.0,Rural,Approved,Approved,0.5506144076990418,True
+Male,Yes,3+,Graduate,No,5703,0.0,128.0,360.0,1.0,Urban,Approved,Approved,0.7056511290654602,True
+Male,No,0,Graduate,No,3858,0.0,76.0,360.0,1.0,Semiurban,Approved,Approved,0.6878139432816204,True
+Male,Yes,0,Graduate,No,3173,3021.0,137.0,360.0,1.0,Urban,Approved,Approved,0.6386745407193677,True
+Male,Yes,3+,Graduate,No,6417,0.0,157.0,180.0,1.0,Rural,Approved,Approved,0.6692049034395234,True
+Male,Yes,0,Graduate,No,9323,0.0,75.0,180.0,1.0,Urban,Approved,Approved,0.691874005858311,True
+Female,No,,Graduate,No,5417,0.0,143.0,480.0,0.0,Urban,Rejected,Rejected,0.03468844712796346,True
+Male,Yes,1,Graduate,No,3089,1280.0,121.0,360.0,0.0,Semiurban,Rejected,Rejected,0.06275373077706206,True
+Male,No,0,Graduate,No,4191,0.0,120.0,360.0,1.0,Rural,Approved,Rejected,0.4971715551376622,False
+Female,No,1,Not Graduate,No,4606,0.0,81.0,360.0,1.0,Rural,Rejected,Rejected,0.36432242682730703,True
+Male,Yes,2,Graduate,No,3900,0.0,90.0,360.0,1.0,Semiurban,Approved,Approved,0.8531773247902456,True
+Male,Yes,0,Graduate,No,3887,2669.0,162.0,360.0,1.0,Semiurban,Approved,Approved,0.763028201246488,True
+Male,Yes,2,Graduate,No,11757,0.0,187.0,180.0,1.0,Urban,Approved,Approved,0.750760079698807,True
+Male,Yes,1,Graduate,No,1625,1803.0,96.0,360.0,1.0,Urban,Approved,Approved,0.5755257558604552,True
+Male,No,0,Graduate,No,8333,3750.0,187.0,360.0,1.0,Rural,Approved,Rejected,0.4387393116544373,False
+Female,No,0,Graduate,Yes,2500,0.0,93.0,360.0,,Urban,Approved,Approved,0.5446888285445513,True
+Male,Yes,0,Graduate,No,3250,0.0,170.0,360.0,1.0,Rural,Rejected,Approved,0.6296267177256413,False
+Male,No,0,Graduate,No,3660,5064.0,187.0,360.0,1.0,Semiurban,Approved,Approved,0.6071157599916397,True
+Male,No,0,Not Graduate,No,2333,1451.0,102.0,480.0,0.0,Urban,Rejected,Rejected,0.019105625656217023,True
+Female,No,0,Graduate,Yes,4583,0.0,133.0,360.0,0.0,Semiurban,Rejected,Rejected,0.05381597970966164,True
+Female,Yes,0,Graduate,No,3625,0.0,108.0,360.0,1.0,Semiurban,Approved,Approved,0.8210601527948768,True
+Male,Yes,,Graduate,No,5667,2667.0,180.0,360.0,1.0,Rural,Approved,Approved,0.5979968011606309,True
+Male,Yes,3+,Graduate,No,6406,0.0,150.0,360.0,1.0,Semiurban,Rejected,Approved,0.8114540533330968,False
+Male,No,0,Graduate,No,2237,0.0,63.0,480.0,0.0,Semiurban,Rejected,Rejected,0.0557168833353346,True
+Male,Yes,0,Graduate,No,7333,8333.0,175.0,300.0,,Rural,Approved,Approved,0.5328157602572071,True
+Male,Yes,0,Graduate,No,4817,923.0,120.0,180.0,1.0,Urban,Approved,Approved,0.6697375037455302,True
+Male,Yes,0,Graduate,No,6133,3906.0,324.0,360.0,1.0,Urban,Approved,Approved,0.5890374959851016,True
+Male,Yes,0,Graduate,No,2425,2340.0,143.0,360.0,1.0,Semiurban,Approved,Approved,0.7683136251320647,True
+Female,No,0,Graduate,No,4124,0.0,115.0,360.0,1.0,Semiurban,Approved,Approved,0.7164298055503693,True
+Female,No,0,Not Graduate,No,1963,0.0,53.0,360.0,1.0,Semiurban,Approved,Approved,0.6413492136172573,True
+Male,Yes,0,Graduate,No,2698,2034.0,122.0,360.0,1.0,Semiurban,Approved,Approved,0.7745981124708896,True
+Male,No,1,Graduate,,3667,0.0,113.0,180.0,1.0,Urban,Approved,Rejected,0.45138016336640596,False
+Male,Yes,0,Graduate,No,3707,3166.0,182.0,,1.0,Rural,Approved,Approved,0.5901180202905947,True
+Male,Yes,3+,Graduate,No,5516,11300.0,495.0,360.0,0.0,Semiurban,Rejected,Rejected,0.04550664357255388,True
+Male,Yes,0,Graduate,Yes,3000,0.0,66.0,360.0,1.0,Urban,Approved,Approved,0.6514065737653145,True
+Male,Yes,0,Graduate,No,3366,2200.0,135.0,360.0,1.0,Rural,Rejected,Approved,0.6118575674098143,False
+Male,Yes,3+,Graduate,No,15000,0.0,300.0,360.0,1.0,Rural,Approved,Approved,0.6421880495396846,True
+Male,Yes,2,Graduate,,2500,1840.0,109.0,360.0,1.0,Urban,Approved,Approved,0.739454814859116,True
+Male,Yes,0,Graduate,No,2920,16.12000084,87.0,360.0,1.0,Rural,Approved,Approved,0.6471542291064096,True
+Male,No,0,Graduate,No,3229,2739.0,110.0,360.0,1.0,Urban,Approved,Approved,0.5043206399472897,True
+Female,No,1,Graduate,No,2600,0.0,160.0,360.0,1.0,Urban,Rejected,Rejected,0.47937254759044456,True
+Female,Yes,2,Graduate,No,4283,2383.0,127.0,360.0,,Semiurban,Approved,Approved,0.8558449479007394,True
+Male,No,0,Graduate,No,8750,4167.0,308.0,360.0,1.0,Rural,Rejected,Rejected,0.40638256672104284,True
+Female,Yes,0,Graduate,No,4333,2451.0,110.0,360.0,1.0,Urban,Rejected,Approved,0.6898280983861732,False
+Female,No,0,Not Graduate,No,2165,0.0,70.0,360.0,1.0,Semiurban,Approved,Approved,0.6378236116692871,True
+Male,Yes,0,Graduate,No,3013,3033.0,95.0,300.0,,Urban,Approved,Approved,0.6484199834363376,True
+Male,No,1,Not Graduate,Yes,4053,2426.0,158.0,360.0,0.0,Urban,Rejected,Rejected,0.010522063077315895,True
+Male,Yes,3+,Graduate,No,3036,2504.0,158.0,360.0,0.0,Semiurban,Rejected,Rejected,0.0910441631373861,True
+Male,No,0,Graduate,No,9508,0.0,187.0,360.0,1.0,Rural,Approved,Rejected,0.4856550289966432,False
+Male,No,1,Graduate,No,3062,1987.0,111.0,180.0,0.0,Urban,Rejected,Rejected,0.01960926863585458,True

@@ -1,0 +1,20 @@
+ERROR PATTERN ANALYSIS
+
+Total incorrect predictions: 21
+
+Actual vs Predicted:
+Predicted_Status  Approved  Rejected
+Actual_Status                       
+Approved                 0        10
+Rejected                11         0
+
+Numerical Feature Summary:
+       ApplicantIncome  CoapplicantIncome  LoanAmount  Loan_Amount_Term  Credit_History
+count            21.00              21.00       20.00             21.00           21.00
+mean           4970.38            1048.95      144.40            348.57            0.95
+std            4146.54            1335.59       92.51             61.83            0.22
+min             150.00               0.00       48.00            180.00            0.00
+25%            2717.00               0.00      112.25            360.00            1.00
+50%            3667.00               0.00      132.50            360.00            1.00
+75%            4917.00            2167.00      160.25            360.00            1.00
+max           18333.00            3750.00      500.00            480.00            1.00

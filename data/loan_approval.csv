@@ -1,0 +1,21 @@
+Income,Credit_Score,Loan_Amount,Employment,Education,Loan_Approved
+45000,750,100000,Salaried,Graduate,Yes
+25000,550,200000,Self-employed,Graduate,No
+60000,800,150000,Salaried,Graduate,Yes
+30000,580,250000,Unemployed,Graduate,No
+75000,780,300000,Salaried,Graduate,Yes
+20000,500,100000,Unemployed,Not Graduate,No
+55000,720,180000,Self-employed,Graduate,Yes
+35000,600,220000,Salaried,Not Graduate,No
+90000,820,400000,Salaried,Graduate,Yes
+28000,520,180000,Unemployed,Not Graduate,No
+65000,760,250000,Salaried,Graduate,Yes
+40000,620,200000,Self-employed,Graduate,No
+80000,790,350000,Salaried,Graduate,Yes
+22000,510,120000,Unemployed,Not Graduate,No
+50000,740,170000,Salaried,Graduate,Yes
+32000,570,230000,Self-employed,Not Graduate,No
+70000,810,280000,Salaried,Graduate,Yes
+27000,540,160000,Unemployed,Graduate,No
+58000,730,210000,Salaried,Graduate,Yes
+38000,590,190000,Self-employed,Not Graduate,No
